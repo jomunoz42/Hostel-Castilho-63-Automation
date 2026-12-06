@@ -58,22 +58,22 @@ to approximately:
 <table>
   <tr>
     <td>🥐</td>
-    <td align="right"><strong>197</strong></td>
+    <td align="right"><strong>204</strong></td>
     <td><strong>Breakfast Lists Generated</strong></td>
   </tr>
   <tr>
     <td>💶</td>
-    <td align="right"><strong>194</strong></td>
+    <td align="right"><strong>201</strong></td>
     <td><strong>City Tax Lists Processed</strong></td>
   </tr>
   <tr>
     <td>🔑</td>
-    <td align="right"><strong>6926</strong></td>
+    <td align="right"><strong>7099</strong></td>
     <td><strong>Guest Access Codes Generated</strong></td>
   </tr>
   <tr>
     <td>📇</td>
-    <td align="right"><strong>167</strong></td>
+    <td align="right"><strong>174</strong></td>
     <td><strong>VCF Contact Files Created</strong></td>
   </tr>
   <tr>
@@ -84,10 +84,10 @@ to approximately:
 </table>
 <br>
 
-⏱️ &nbsp; **~481 &nbsp; Hours of Manual Work Saved**
+⏱️ &nbsp; **~497 &nbsp; Hours of Manual Work Saved**
 <br>
 
-<sub>Statistics tracked since: <strong>2026-03-03</strong> · Last updated: <strong>2026-11-29</strong></sub><br>
+<sub>Statistics tracked since: <strong>2026-03-03</strong> · Last updated: <strong>2026-12-06</strong></sub><br>
 <sub><strong>All statistics are derived from real execution logs, which are kept private and can be verified.</strong></sub>
 
 <!-- HC63_METRICS_END -->
